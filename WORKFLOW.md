@@ -113,6 +113,40 @@ applying the approved batch of edits. Do not let failed, stale, or legacy report
 drive automatic revisions. Passing attribution checks does not validate taste,
 interpretation, completeness of evidence, or creative quality.
 
+## Genre-study rewrite (candidate)
+
+Candidate. Drawn from one project and one reader, and not yet blind tested. Use it when a
+complete draft is clean and logical but does not pull the reader, and the genre makes a
+promise the pages are not keeping. It is a whole-draft procedure, not a polish pass.
+
+1. Read every note the writer left and name the one note behind them. Say it in a sentence.
+2. Pick the thing the genre lets you count: scares in horror, laughs or set pieces in
+   comedy, reversals or threats in a thriller. The writer may name it. If not, propose it.
+3. Diagnose the current draft by page for that thing: where each beat falls, what type it
+   is, the longest stretch with none, what repeats, and which promise is never delivered.
+4. Read produced scripts in the same vein and count the same thing in them: the page of
+   the first beat, the interval, the types, where the big moments land. Read for the
+   pattern, not for style. Say plainly which scripts were read in full, which in part, and
+   which were only counted.
+5. Turn the count into a budget before writing: page targets, a list of types to rotate,
+   and the largest quiet stretch allowed.
+6. Rewrite the whole draft to the budget, in parts. Do not patch the old draft. Apply every
+   writer note. Where a note says "discuss", make a call and flag it.
+7. Run mechanical checks on each part, cut to length, read the whole thing straight
+   through for continuity, and trace every cut to what it breaks later.
+8. Map the finished pages against the budget. Report the map, the longest quiet stretch,
+   every target missed, and every story decision the writer has not approved.
+
+Why it is a candidate: on one script a first draft written straight from an approved
+structure left the writer cold by page 30. The second draft followed the steps above and
+was approved with one note, then well received by outside readers. The two drafts did not
+start from the same information, since the second had the writer's notes. Step 5 is the
+step that turns reading into pages: the study only helps once it becomes numbers the
+draft has to hit. Hitting the numbers is not evidence that the pages work.
+
+A worked count for one kind of horror is in `codex/horror-scare-cadence.md`. It is a
+candidate reference for that vein only.
+
 ## Scope
 
 Craft doctrine can be applied by a person or a model. Source-quotation validation
