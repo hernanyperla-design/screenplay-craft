@@ -132,6 +132,9 @@ passes with no read between them. The second followed the steps above. Genre doe
 change the steps. It changes which reference scripts are read and which register rules
 apply.
 
+For a true-life crime story with a deadpan comic voice, see the candidate reference
+`codex/true-life-dark-comedy.md`. It is for that register only.
+
 ## Source-based critique and revision
 
 Follow `EVIDENCE.md` and run the shared validator before presenting a source-based
