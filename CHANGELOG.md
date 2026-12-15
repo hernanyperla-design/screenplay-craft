@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15
+
+- Added `codex/true-life-dark-comedy.md`, a candidate reference for true-crime stories told
+  by an insider with a deadpan comic voice. One project, one reader, not blind tested. Each
+  item says whether the writer asked for it or it was inferred.
+- Pointed to it from the act-level rewrite protocol. No stable rule changed.
+
 ## 2026-12-07
 
 - Added a candidate procedure for a genre-study rewrite to the workflow: name the note
