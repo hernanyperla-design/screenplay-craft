@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-07
+
+- Added a candidate procedure for a genre-study rewrite to the workflow: name the note
+  behind the notes, count one thing the genre promises in the draft and in produced
+  scripts, set a page budget, rewrite the whole draft to it, and map the result.
+- Added `codex/horror-scare-cadence.md`, a candidate reference with page targets and scare
+  types for one kind of supernatural horror.
+- Both come from one project and one reader. No stable rule changed, and neither has been
+  blind tested.
+
 ## 2026-11-22
 
 - Added a candidate protocol for act-level rewrites to the workflow: full read and notes
