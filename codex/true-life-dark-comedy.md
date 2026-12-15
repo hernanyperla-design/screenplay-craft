@@ -9,7 +9,8 @@ How it was made: the writer's page notes across several passes of one script, hi
 of a rebuilt last act, and a look at produced scripts in the vein. The last acts or key
 sequences of five were read for that rebuild, not the whole scripts. Each item below is
 marked **Noted** (the writer asked for it or approved it directly) or **Inferred** (a
-reading of why the approved pages work). No script text is reproduced here.
+reading of why the approved pages work). The writer reviewed the inferred items on
+2026-12-15 and agreed with all of them. No script text is reproduced here.
 
 ## Where the jokes come from
 
