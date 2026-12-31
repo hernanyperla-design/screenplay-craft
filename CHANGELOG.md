@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-31
+
+- Rebuilt the codex around one question: do pages written with a rule beat pages written without
+  it? Cut from about 6,900 words to about 1,700. Results, including losses, in `evals/RESULTS.md`.
+- Removed: the beat-sheet page table, G.O.D.D., general dialogue, action-line and format rules,
+  the scored checklists, and the long mystery list. Current models do these unprompted.
+- Kept and tightened: openings, wound and ending, who-knows-what, this writer's commercial
+  thriller preferences, revision boundaries.
+- Added: the model's own default choices to avoid, stopping at the peak, one mechanism per scene.
+- Set-piece advice reduced to a revision check after unguided action scenes won.
+- Allowed a short playable tell or one line of narrator's voice, which the old ban on anything
+  unfilmable ruled out.
+- Folded `REVISION-DECISIONS.md` into the codex. Shortened the workflow and both references.
+- The quote checker is unchanged. It is now asked for only when a tool will apply the notes, or
+  when notes are called verified, instead of on every critique.
+
 ## 2026-12-15
 
 - Added `codex/true-life-dark-comedy.md`, a candidate reference for true-crime stories told

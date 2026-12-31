@@ -1,50 +1,31 @@
 ---
 name: screenplay-craft
-description: Shared screenplay writing, revision, and critique doctrine. Use for screenplay, pilot, treatment, scene, dialogue, and script-note work. Loads current doctrine and source-evidence validation from the screenplay-craft GitHub master. Mechanical quote checks require Python 3.10+.
+description: Screenplay craft notes for writing, revising, or critiquing a screenplay, pilot, treatment, outline, scene, or dialogue pass. Loads the current lean codex from the screenplay-craft GitHub repository. Holds only guidance that adds to what the model already does well.
 ---
 
 # Screenplay Craft
 
-This is a bootstrap. Keep workflow instructions in the repository, so an installed
-copy of this skill can load future improvements without being reinstalled.
+1. Get the current notes. Clone if missing, otherwise update a clean checkout:
 
-## Refresh the master on each invocation
+   ```bash
+   git clone --depth 1 https://github.com/hernanyperla-design/screenplay-craft ~/screenplay-craft
+   git -C ~/screenplay-craft status --porcelain
+   git -C ~/screenplay-craft pull --ff-only origin main
+   ```
 
-Use the user's existing `~/screenplay-craft` checkout. Clone it if missing:
+   Never reset, stash or overwrite local changes. If the refresh fails, say so and name the
+   commit you used. If there is no copy at all, work from your own ability and say that.
 
-```bash
-git clone --depth 1 https://github.com/hernanyperla-design/screenplay-craft ~/screenplay-craft
-```
+2. Read `codex/craft-codex.md`. It is short.
 
-For an existing checkout, check for local modifications first:
+3. Open other files only when the job calls for them:
 
-```bash
-git -C ~/screenplay-craft status --porcelain
-```
+   | Job | File |
+   |---|---|
+   | Rebuilding an act or a whole draft | `WORKFLOW.md` |
+   | Whole-draft pass on a curse or game horror | `codex/horror-scare-cadence.md` |
+   | True-crime story told by a deadpan insider | `codex/true-life-dark-comedy.md` |
+   | Notes that a tool will apply automatically | `EVIDENCE.md` |
 
-If clean, update the checkout with:
-
-```bash
-git -C ~/screenplay-craft pull --ff-only origin main
-```
-
-Do not reset, stash, switch branches, or overwrite local changes automatically.
-If refresh fails, or local changes prevent it, report that the master was not
-refreshed and identify the available commit. Do not claim an offline or modified
-copy is current. An available cached version may still be used with that caveat.
-If no checkout is available, state the limitation rather than inventing its rules.
-
-## Read the shared instructions
-
-Read these from the refreshed checkout before doing craft work:
-
-1. `codex/craft-codex.md`
-2. `WORKFLOW.md`
-3. `EVIDENCE.md` when critiquing existing source material or applying those notes
-
-Follow the source-quote validator and revision check in `EVIDENCE.md`. If execution
-is unavailable, label notes unverified and do not automatically apply them.
-
-The repository contains no private screenplay corpus. Use only source material
-actually supplied in the session. Existing user authorization governs the scope
-of revisions; passing validation does not grant additional authority.
+The writer's instructions and the project's own notes outrank everything here. If a note makes
+the page worse, drop the note and tell the writer which one.
